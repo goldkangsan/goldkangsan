@@ -13,7 +13,7 @@ I received my B.S. in **Industrial & Management Engineering from Korea Universit
 ### Selected experience
 
 - **Passenger comfort:** Contributed to study design for motion-sickness-reducing vehicle UX and multimodal cues.
-- **Driving behavior:** Built CARLA-based scenarios and defined event-level measures such as lane deviation, response latency, headway, and jerk.
+- **Driving behavior:** Built CARLA-based scenarios and defined event-level measures such as lane deviation, response latency, headway, and jerk. [CARLA driving-simulator pilot and setup guide](https://github.com/goldkangsan/CARLA#readme)
 - **UX research:** Supported task-based Smart TV usability tests and interviews, including observation synthesis and eye-tracking preprocessing.
 
 ### Methods & tools
