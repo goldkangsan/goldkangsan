@@ -1,22 +1,35 @@
 # Hi, I'm Kangsan 👋
 
-I'm an M.S. student in Industrial Engineering at **Seoul National University (LET Lab)**, studying automotive HCI, vehicle UX/HMI, and human factors.
+I'm an M.S. student in Industrial Engineering at **Seoul National University**, working on automotive HCI and human factors in the **LET Lab**. My research interests include driver behavior, passenger comfort, and vehicle interfaces.
 
-I received my B.S. in **Industrial & Management Engineering from Korea University** in 2026. Before joining SNU, I was an **undergraduate research intern at KAIST's Interactive Computing Laboratory (ICLab)** (July 2025–February 2026), where I worked on CARLA-based driving simulation and behavioral measures.
+I earned my B.S. in Industrial & Management Engineering at **Korea University** in 2026.
 
-### Research interests
+## Research labs
 
-- Vehicle interfaces for drivers and passengers in automated mobility
-- Passenger comfort, motion sickness, and visual and auditory cues
-- Driving simulator experiments, eye tracking, telemetry, and usability evaluation
+| Lab | Research | My contribution |
+| --- | --- | --- |
+| **SNU · LET Lab**<br>M.S. student | Passenger comfort | Helped design a study of visual and auditory cues to reduce motion sickness. |
+| **KAIST · Interactive Computing Laboratory (ICLab)**<br>Undergraduate intern, Jul 2025 – Feb 2026 | [Driving behavior in CARLA](https://github.com/goldkangsan/CARLA) | Built driving scenarios and defined how to measure braking and lane keeping. |
 
-### Selected experience
+## Course projects
 
-- **Passenger comfort:** Contributed to study design for motion-sickness-reducing vehicle UX and multimodal cues.
-- **Driving behavior:** Built CARLA-based scenarios and defined event-level measures such as lane deviation, response latency, headway, and jerk. [CARLA driving-simulator pilot and setup guide](https://github.com/goldkangsan/CARLA#readme)
-- **UX research:** Supported task-based Smart TV usability tests and interviews, including observation synthesis and eye-tracking preprocessing.
+| University & course | Project | What we did |
+| --- | --- | --- |
+| **SNU** · Healthcare Service Innovation | [CareBridge](https://github.com/goldkangsan/carebridge-prototype) | Our team prototyped the referral and response process between hospitals. |
+| **Korea University** · Human Factors Engineering | [KLIB2 library reservations](https://github.com/goldkangsan/human-factors-engineering) | I analyzed the booking steps and designed Figma prototypes for a 30-student study. |
+| **Korea University** · Programming for Data Analysis | [World Happiness Report](https://github.com/goldkangsan/programming-for-data-analysis) | I compared regional happiness scores and year-to-year changes in R. |
 
-### Methods & tools
+## Student societies & competitions
+
+| Activity | Project | What we did |
+| --- | --- | --- |
+| **InsightGraphy** · Industry collaboration | [배달특급 ‘우리동네’](https://github.com/goldkangsan/insightgraphy-industry-project) | I designed a Figma map for finding restaurants and checking food truck schedules. |
+| **KUBIG Conference** · Multimodal team | [Anime Action Scene Generator](https://github.com/goldkangsan/anime-action-scene) | Our team compared 2D and 3D motion guides for character animation. [Moore-AnimateAnyone](https://github.com/goldkangsan/moore-animate-anyone) |
+| **22nd Undergraduate Project Competition** | [Last-bus route optimization](https://github.com/goldkangsan/undergraduate-project-competition) | I presented our team’s model for choosing stops based on travel time and cost. |
+
+### UX research & methods
+
+I supported Smart TV usability tests and interviews, summarized observations, and preprocessed eye-tracking data.
 
 **Methods:** within-subject experiments · usability testing · semi-structured interviews · motion-sickness and workload measures  
 **Tools:** Python · R · SQL · CARLA · Figma · JavaScript/React
