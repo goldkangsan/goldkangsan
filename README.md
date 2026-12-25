@@ -2,7 +2,25 @@
 
 I'm an M.S. student in Industrial Engineering at **Seoul National University**, working on automotive HCI and human factors in the **LET Lab**. My research interests include driver behavior, passenger comfort, and vehicle interfaces.
 
-I earned my B.S. in Industrial & Management Engineering at **Korea University** in 2026.
+**[Research website](https://goldkangsan.github.io/)** · [CV](https://goldkangsan.github.io/cv/kangsan-keum-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/kangsan-keum-6b4560302/)
+
+## Selected work
+
+[![Sub4 driving scenario in CARLA. A motorcycle comes to a stop near a crosswalk.](https://raw.githubusercontent.com/goldkangsan/CARLA/main/media/sub4-town05-motorcycle.gif)](https://github.com/goldkangsan/CARLA)
+
+**[Driving behavior in CARLA](https://github.com/goldkangsan/CARLA)** · KAIST ICLab<br>
+I built four scenarios and defined braking and lane-keeping measures. [Study design](https://github.com/goldkangsan/CARLA#study-design) · [Browse the source](https://github.com/goldkangsan/CARLA/blob/main/Pilot_Sub4.py)
+
+<p align="center">
+  <a href="https://goldkangsan.github.io/demos/library/index.html"><img src="https://raw.githubusercontent.com/goldkangsan/human-factors-engineering/main/figures/cover.png" alt="KLIB2 original and revised library booking screens" width="49%"></a>
+  <a href="https://carebridge-prototype-gilt.vercel.app"><img src="https://raw.githubusercontent.com/goldkangsan/carebridge-prototype/main/presentation/16.png" alt="CareBridge patient and clinic screens" width="49%"></a>
+</p>
+
+| Interface | What to try | Evidence |
+| --- | --- | --- |
+| [KLIB2](https://goldkangsan.github.io/demos/library/index.html) | Compare the seat grid with the actual desk layout. | [30-student usability study](https://github.com/goldkangsan/human-factors-engineering#실험-결과) |
+| [CareBridge](https://carebridge-prototype-gilt.vercel.app) | Follow a referral from a clinic request to the first visit. | [Prototype and evaluation plan](https://github.com/goldkangsan/carebridge-prototype) |
+| [배달특급 · 우리동네](https://goldkangsan.github.io/demos/delivery/index.html) | Choose a food truck to see its next stop. | [Figma screens and walkthrough](https://github.com/goldkangsan/insightgraphy-industry-project) |
 
 ## Research labs
 
@@ -28,14 +46,14 @@ I earned my B.S. in Industrial & Management Engineering at **Korea University** 
 | **2023 FIELD CAMP** · Team Excellence Award | [Crude oil inventory management](https://github.com/goldkangsan/goldkangsan/tree/main/projects/field-camp) | I analyzed crude oil data and simulated how delivery delays affect stock shortages and ordering costs. |
 | **22nd Undergraduate Project Competition** | [Last-bus route optimization](https://github.com/goldkangsan/undergraduate-project-competition) | I presented our team’s model for choosing stops based on travel time and cost. |
 
-### UX research & methods
+## UX research & methods
 
 **Wrtn Campus Leader · Individual Excellence Award**　Mar–Jul 2024<br>
 [Generative AI in student report writing](https://github.com/goldkangsan/goldkangsan/tree/main/projects/wrtn-campus-leader) · I interviewed three students and helped map 14 steps from topic selection to citation checks. Our team also surveyed 58 people in their twenties.
 
 I supported Smart TV usability tests and interviews, summarized observations, and preprocessed eye-tracking data.
 
-**Methods:** within-subject experiments · usability testing · semi-structured interviews · motion-sickness and workload measures  
+**Methods:** within-subject experiments · usability testing · semi-structured interviews · motion-sickness and workload measures<br>
 **Tools:** Python · R · SQL · CARLA · Figma · JavaScript/React
 
-[Website](https://goldkangsan.github.io/) · [LinkedIn](https://www.linkedin.com/in/kangsan-keum-6b4560302/) · [GitHub](https://github.com/goldkangsan)
+[GitHub](https://github.com/goldkangsan) · [LinkedIn](https://www.linkedin.com/in/kangsan-keum-6b4560302/)
