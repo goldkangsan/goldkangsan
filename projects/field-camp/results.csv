@@ -1,0 +1,5 @@
+scenario,R,S,runs,mean_cost,runs_with_shortage,mean_shortage_periods
+before,44,91,1000,18623.50,39,0.039
+before,51,98,1000,19339.26,0,0.000
+after,44,91,1000,29350.62,427,0.705
+after,51,98,1000,28722.23,180,0.228
