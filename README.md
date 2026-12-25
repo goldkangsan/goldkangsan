@@ -38,4 +38,4 @@ I supported Smart TV usability tests and interviews, summarized observations, an
 **Methods:** within-subject experiments · usability testing · semi-structured interviews · motion-sickness and workload measures  
 **Tools:** Python · R · SQL · CARLA · Figma · JavaScript/React
 
-[LinkedIn](https://www.linkedin.com/in/kangsan-keum-6b4560302/) · [GitHub](https://github.com/goldkangsan)
+[Website](https://goldkangsan.github.io/) · [LinkedIn](https://www.linkedin.com/in/kangsan-keum-6b4560302/) · [GitHub](https://github.com/goldkangsan)
