@@ -29,6 +29,9 @@ I earned my B.S. in Industrial & Management Engineering at **Korea University** 
 
 ### UX research & methods
 
+**Wrtn Campus Leader · Individual Excellence Award**　Mar–Jul 2024<br>
+[Generative AI in student report writing](https://github.com/goldkangsan/goldkangsan/tree/main/projects/wrtn-campus-leader) · I interviewed three students and helped map 14 steps from topic selection to citation checks. Our team also surveyed 58 people in their twenties.
+
 I supported Smart TV usability tests and interviews, summarized observations, and preprocessed eye-tracking data.
 
 **Methods:** within-subject experiments · usability testing · semi-structured interviews · motion-sickness and workload measures  
